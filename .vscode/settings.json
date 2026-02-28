@@ -1,0 +1,56 @@
+{
+  // ========= FORMATTER =========
+  "editor.defaultFormatter": "biomejs.biome",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+  "editor.formatOnType": false,
+
+  // Indentação padrão (seguindo seu biome.json sugerido)
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+
+  // ========= IMPORTS =========
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always",
+    "source.fixAll.eslint": "always",
+    "source.fixAll.biome": "always"
+  },
+
+  // ========= TAILWIND =========
+  "tailwindCSS.includeLanguages": {
+    "typescript": "html",
+    "typescriptreact": "html"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    [
+      "cva\\(([^)]*)\\)",
+      "[\"'`]([^\"'`]*).*?[\"'`]"
+    ],
+    [
+      "cn\\(([^)]*)\\)",
+      "[\"'`]([^\"'`]*).*?[\"'`]"
+    ]
+  ],
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.validate": true,
+
+  // ========= TYPESCRIPT =========
+  "typescript.tsserver.log": "off",
+  "typescript.preferences.importModuleSpecifier": "shortest",
+
+  // ========= FILES =========
+  "files.eol": "\n",
+  "files.autoSave": "afterDelay",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+
+  // ========= EDITOR UX =========
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+
+  // ========= DEBUGGING =========
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+}
